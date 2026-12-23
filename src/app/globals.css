@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "@digital-go-jp/tailwind-theme-plugin/v4";
 
 :root {
   --background: #ffffff;
